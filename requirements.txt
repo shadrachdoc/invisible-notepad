@@ -1,0 +1,9 @@
+# Invisible Notepad — Python dependencies
+# No third-party packages required.
+# Everything used is part of the Python standard library:
+#   - tkinter  (GUI — included with Python on Windows; install python3-tk on Linux)
+#   - ctypes   (Windows API calls for screen-capture hiding)
+#
+# Python >= 3.8 required
+# OS:  Windows 10 v2004+ (build 19041+) for screen-hide feature
+#      Linux / macOS supported (screen-hide feature inactive on non-Windows)
